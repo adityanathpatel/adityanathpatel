@@ -21,6 +21,10 @@
 - 🚀 Focused on turning **ideas into practical, impactful technology**
 - 🤝 Open to **collaborating on innovative projects**
 
+<div align="center">
+<img src="https://komarev.com/ghpvc/?username=adityanathpatel&label=Profile%20Views&color=0ea5e9&style=for-the-badge" alt="Views" />
+</div>
+
 [![An image of @adityanathpatel's Holopin badges, which is a link to view their full Holopin profile](https://holopin.me/adityanathpatel)](https://holopin.io/@adityanathpatel)
 
 ### 🎯 My Goal
