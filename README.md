@@ -4,8 +4,9 @@
 
 </div>
 <div  align="center">
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&width=435&lines=Exploring+new+technologies+and+constantly+learning.;Passionate+about+full-stack+development+and+problem-solving.;Building+scalable+and+efficient+web+applications.;Experienced+in+React%2C+Next.js%2C+Node.js%2C+and+databases.;Open-source+contributor+and+tech+enthusiast.;Bridging+frontend+and+backend+for+seamless+user%C2%A0experiences." alt="Typing SVG" />
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=20&duration=2500&pause=1000&color=00F2FE&center=true&vCenter=true&width=750&height=50&lines=Exploring+new+technologies+and+constantly+learning.;Passionate+about+full-stack+development+and+problem-solving.;Building+scalable+and+efficient+web+applications.;Experienced+in+React%2C+Next.js%2C+Node.js%2C+and+databases.;Open-source+contributor+and+tech+enthusiast.;Bridging+frontend+and+backend+for+seamless+user%C2%A0experiences." alt="Typing SVG" />
 </div>
+
 
 🎓 **Computer Science Student** at **SRMCEM, Lucknow**, passionate about technology, problem-solving, and building impactful solutions.
 
