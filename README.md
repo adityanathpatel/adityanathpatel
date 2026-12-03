@@ -10,7 +10,9 @@
 
 🎓 **Computer Science Student** at **SRMCEM, Lucknow**, passionate about technology, problem-solving, and building impactful solutions.
 
----
+<p align="center">
+  <img src="https://raw.githubusercontent.com/adityanathpatel/adityanathpatel/main/assets/animated-divider.svg" width="100%" alt="Divider" />
+</p>
 
 ### 🚀 About Me
 
