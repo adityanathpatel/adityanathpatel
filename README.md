@@ -70,10 +70,19 @@ To continuously expand my technical skills, build meaningful projects, and contr
 </div>
 
 ## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=adityanathpatel&theme=radical&no-frame=false&no-bg=true&margin-w=4)
+
+<div align="center">
+  <a href="https://github.com/yashraj-rastogi">
+    <img src="https://github-profile-trophy-mu.vercel.app/?username=yashraj-rastogi&theme=tokyonight&no-frame=true&column=6&margin-w=4" />
+  </a>
+</div>
 
 ### ✍️ Random Dev Quote
+<div align="center">
+  
 ![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
+
+</div>
 
 ### 🔝 Top Contributed Repo
 ![](https://github-contributor-stats.vercel.app/api?username=adityanathpatel&limit=5&theme=dark&combine_all_yearly_contributions=true)
