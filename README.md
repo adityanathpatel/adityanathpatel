@@ -72,8 +72,8 @@ To continuously expand my technical skills, build meaningful projects, and contr
 ## 🏆 GitHub Trophies
 
 <div align="center">
-  <a href="https://github.com/yashraj-rastogi">
-    <img src="https://github-profile-trophy-mu.vercel.app/?username=yashraj-rastogi&theme=tokyonight&no-frame=true&column=6&margin-w=4" />
+  <a href="https://github.com/adityanathpatel">
+    <img src="https://github-profile-trophy-mu.vercel.app/?username=adityanathpatel &theme=tokyonight&no-frame=true&column=6&margin-w=4" />
   </a>
 </div>
 
