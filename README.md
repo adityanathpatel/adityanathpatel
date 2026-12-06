@@ -73,7 +73,7 @@ To continuously expand my technical skills, build meaningful projects, and contr
 
 <div align="center">
   <a href="https://github.com/adityanathpatel">
-    <img src="https://github-profile-trophy-mu.vercel.app/?username=adityanathpatel &theme=tokyonight&no-frame=true&column=6&margin-w=4" />
+    <img src="https://github-profile-trophy-mu.vercel.app/?username=adityanathpatel&theme=tokyonight&no-frame=true&column=6&margin-w=4" />
   </a>
 </div>
 
